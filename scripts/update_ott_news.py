@@ -17,7 +17,7 @@ for url in FEEDS:
         with urllib.request.urlopen(req, timeout=25) as response:
             root = ET.fromstring(response.read())
         for node in root.findall("./channel/item"):
-            title = re.sub(r"\\s+", " ", unescape(node.findtext("title", ""))).strip()
+            title = re.sub(r"\s+", " ", unescape(node.findtext("title", ""))).strip()
             link = node.findtext("link", "").strip()
             source = node.findtext("source", "News source")
             pub = node.findtext("pubDate", "")
