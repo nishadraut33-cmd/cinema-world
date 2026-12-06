@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cinema World helps you discover movies in every language, explore trailers and find official legal viewing options.">
+<meta name="theme-color" content="#0c101b">
+<title>Cinema World | Movies, Trailers & Reviews</title>
+<style>
+:root{--bg:#0c101b;--panel:#171e2d;--line:#303b51;--text:#f5f6fa;--muted:#aeb8ca;--gold:#f3c36a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#202b42 0,var(--bg) 58%);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{position:sticky;top:0;background:#0c101bee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:2}
+.wrap{max-width:1100px;margin:auto;padding:16px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:23px;font-weight:900;letter-spacing:.5px}.brand span,h1 span{color:var(--gold)}nav{display:flex;gap:15px;font-size:13px;color:var(--muted)}
+.hero{padding:38px 0 20px}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:800}
+h1{font-size:clamp(34px,7vw,56px);line-height:1.04;margin:10px 0}.hero p,.note{color:var(--muted);line-height:1.65}
+.search{display:flex;gap:9px;margin-top:20px}.search input,select{min-width:0;flex:1;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:13px;font:inherit}
+button{background:var(--gold);color:#211707;border:0;border-radius:11px;padding:12px 16px;font-weight:800;font:inherit}
+.ad{margin:22px 0;padding:18px;border:1px dashed #65718a;border-radius:14px;text-align:center;color:var(--muted);font-size:12px}.ad b{display:block;color:var(--text);margin-bottom:4px}
+.section{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:25px 0 14px}.section h2{font-size:21px;margin:0}
+.filters{display:flex;gap:8px;overflow:auto;padding:2px 0 13px}.chip{white-space:nowrap;background:var(--panel);border:1px solid var(--line);color:var(--muted);padding:9px 13px;border-radius:30px;font-size:13px}.chip.active{background:var(--gold);color:#211707}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.card{background:linear-gradient(145deg,#1d283b,#131925);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.poster{height:175px;display:grid;place-items:center;font-size:42px;background:linear-gradient(135deg,#354967,#171e2c);position:relative}.poster small{position:absolute;bottom:10px;left:10px;background:#0009;padding:5px 8px;border-radius:7px;font-size:10px}
+.info{padding:12px}.info h3{margin:0 0 5px;font-size:16px}.meta,.desc{font-size:12px;color:var(--muted);line-height:1.5}.desc{min-height:38px;color:#cbd2df}
+.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.actions a{font-size:12px;padding:9px 10px;border-radius:9px;background:var(--gold);color:#211707;font-weight:800;text-decoration:none}.actions a.alt{background:#303d55;color:white}
+.empty{grid-column:1/-1;text-align:center;padding:25px;background:var(--panel);border-radius:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);margin-top:35px;color:var(--muted);font-size:12px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.poster{height:220px}}@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:22px}}
+</style></head>
+<body>
+<header><div class="wrap top"><a class="brand" href="#"><span>CINEMA</span> WORLD</a><nav><a href="#movies">Movies</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div class="eyebrow">Your movie discovery hub</div><h1>Every language.<br><span>One cinema world.</span></h1><p>Discover films from around the world, explore trailers, read original reviews and find authorized ways to watch from official platforms and rights holders.</p><div class="search"><input id="q" type="search" placeholder="Search movie, language or genre…" aria-label="Search movies"><button id="searchBtn">Search</button></div></section>
+<div class="ad"><b>ADVERTISEMENT SPACE</b>Placeholder only — add advertising code only after your publisher account is approved.</div>
+<section id="movies"><div class="section"><h2>Explore movies</h2><select id="lang" aria-label="Filter by language"><option value="all">All languages</option><option>Hindi</option><option>English</option><option>Tamil</option><option>Telugu</option><option>Malayalam</option><option>Marathi</option><option>Punjabi</option><option>Kannada</option><option>Bengali</option></select></div>
+<div class="filters" id="filters"><button class="chip active" data-genre="all">All</button><button class="chip" data-genre="Drama">Drama</button><button class="chip" data-genre="Comedy">Comedy</button><button class="chip" data-genre="Action">Action</button><button class="chip" data-genre="Documentary">Documentary</button><button class="chip" data-genre="Animation">Animation</button></div><div class="grid" id="grid"></div></section>
+<div class="ad"><b>ADVERTISEMENT SPACE</b>Keep ads clearly separate from movie information and navigation.</div>
+<section id="about"><div class="section"><h2>About Cinema World</h2></div><p class="note">Cinema World is an independent movie-discovery website. We do not host or upload copyrighted movies. Viewing links must lead only to official streaming services, verified rights-holder pages or authorized public-domain sources. Movie reviews and descriptions should be original.</p></section>
+<section id="contact"><div class="section"><h2>Contact</h2></div><p class="note">Website owner: add a working contact email here. Publish separate Privacy Policy and Terms pages before applying to an advertising network.</p></section>
+</main><footer><div class="wrap">© <span id="year"></span> Cinema World. All rights reserved.<br>Not affiliated with any film studio or streaming service. Availability and rights vary by country.</div></footer>
+<script>
+/* Replace demo entries with original descriptions and authorized official links only. */
+const movies=[
+{title:"Demo: The Silent City",year:"2024",language:"Hindi",genre:"Drama",rating:"—",description:"Demo listing. Replace this with your own original review and a verified legal viewing link.",watchUrl:"",trailerUrl:""},
+{title:"Demo: Beyond the Horizon",year:"2023",language:"English",genre:"Documentary",rating:"—",description:"Add a short original description and an official trailer link from the rights holder.",watchUrl:"",trailerUrl:""},
+{title:"Demo: Chennai Stories",year:"2022",language:"Tamil",genre:"Comedy",rating:"—",description:"List films from any language with authorized streaming or rights-holder links.",watchUrl:"",trailerUrl:""}
+];
+const grid=document.getElementById('grid'),q=document.getElementById('q'),lang=document.getElementById('lang');let genre='all';
+function validUrl(s){try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?u.href:''}catch{return ''}}
+function render(){const term=q.value.trim().toLowerCase(),items=movies.filter(m=>(lang.value==='all'||m.language===lang.value)&&(genre==='all'||m.genre===genre)&&[m.title,m.language,m.genre,m.description].join(' ').toLowerCase().includes(term));grid.innerHTML='';if(!items.length){grid.innerHTML='<div class="empty">No movies found. Try another search.</div>';return}items.forEach(m=>{const card=document.createElement('article');card.className='card';const poster=document.createElement('div');poster.className='poster';poster.textContent='🎬';const small=document.createElement('small');small.textContent=m.language+' • '+m.year;poster.appendChild(small);const info=document.createElement('div');info.className='info';const h=document.createElement('h3');h.textContent=m.title;const meta=document.createElement('div');meta.className='meta';meta.textContent=m.genre+' · Rating: '+m.rating;const desc=document.createElement('p');desc.className='desc';desc.textContent=m.description;const actions=document.createElement('div');actions.className='actions';const w=validUrl(m.watchUrl),t=validUrl(m.trailerUrl);if(w){const a=document.createElement('a');a.href=w;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Official Watch';actions.appendChild(a)}if(t){const a=document.createElement('a');a.href=t;a.target='_blank';a.rel='noopener noreferrer';a.className='alt';a.textContent='Official Trailer';actions.appendChild(a)}if(!w&&!t){const s=document.createElement('span');s.className='note';s.textContent='Official links not added yet';actions.appendChild(s)}info.append(h,meta,desc,actions);card.append(poster,info);grid.appendChild(card)})}
+document.getElementById('searchBtn').addEventListener('click',render);q.addEventListener('input',render);lang.addEventListener('change',render);document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button[data-genre]');if(!b)return;genre=b.dataset.genre;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()});document.getElementById('year').textContent=new Date().getFullYear();render();
+</script></body></html>
