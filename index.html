@@ -34,6 +34,18 @@ button{background:var(--gold);color:#211707;border:0;border-radius:11px;padding:
 .empty{grid-column:1/-1;text-align:center;padding:25px;background:var(--panel);border-radius:14px;color:var(--muted)}
 footer{border-top:1px solid var(--line);margin-top:35px;color:var(--muted);font-size:12px}
 @media(min-width:650px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.poster{height:220px}}@media(min-width:900px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.wrap{padding:22px}}
+
+/* Authorized download selector */
+.download-modal{position:fixed;inset:0;background:#050811eF;z-index:20;display:none;align-items:center;justify-content:center;padding:18px}
+.download-modal.open{display:flex}.download-panel{width:min(100%,430px);background:#171e2d;border:1px solid #46536b;border-radius:18px;padding:22px;box-shadow:0 20px 70px #0009}
+.download-panel h2{margin:0 0 8px}.download-panel p{color:#aeb8ca;line-height:1.55;font-size:14px}
+.quality-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}
+.quality-choice{background:#27344a;color:#fff;border:1px solid #53627d;border-radius:10px;padding:12px 5px;font-weight:800;cursor:pointer}
+.quality-choice.selected{background:#f3c36a;color:#211707;border-color:#f3c36a}
+.download-status{background:#0c101b;border:1px solid #303b51;border-radius:10px;padding:12px;color:#dce3ef;font-size:13px;line-height:1.5;min-height:48px}
+.download-close{margin-top:14px;width:100%;background:#303d55;color:#fff;cursor:pointer}
+.actions button.download-trigger{font-size:12px;padding:9px 10px;border-radius:9px;background:#f3c36a;color:#211707;font-weight:800;cursor:pointer}
+
 </style></head>
 <body>
 <header><div class="wrap top"><a class="brand" href="#"><span>CINEMA</span> WORLD</a><nav><a href="#movies">Movies</a><a href="ott-guide.html">OTT Guide</a><a href="#platforms">Watch legally</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
@@ -88,5 +100,43 @@ async function loadOttNews(){
  }catch(e){box.innerHTML='<div class="empty">News feed is waiting for its first automatic refresh.</div>';stamp.textContent='Not refreshed yet';}
 }
 loadOttNews();
+
+
+/* Download flow: only rights-holder/owner-authorized files may be added to a movie's downloads map.
+   Example: downloads:{ "480p":"https://your-authorized-host/video-480.mp4", ... } */
+(function setupAuthorizedDownloads(){
+ const style=document.createElement('style');style.textContent="\n/* Authorized download selector */\n.download-modal{position:fixed;inset:0;background:#050811eF;z-index:20;display:none;align-items:center;justify-content:center;padding:18px}\n.download-modal.open{display:flex}.download-panel{width:min(100%,430px);background:#171e2d;border:1px solid #46536b;border-radius:18px;padding:22px;box-shadow:0 20px 70px #0009}\n.download-panel h2{margin:0 0 8px}.download-panel p{color:#aeb8ca;line-height:1.55;font-size:14px}\n.quality-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:18px 0}\n.quality-choice{background:#27344a;color:#fff;border:1px solid #53627d;border-radius:10px;padding:12px 5px;font-weight:800;cursor:pointer}\n.quality-choice.selected{background:#f3c36a;color:#211707;border-color:#f3c36a}\n.download-status{background:#0c101b;border:1px solid #303b51;border-radius:10px;padding:12px;color:#dce3ef;font-size:13px;line-height:1.5;min-height:48px}\n.download-close{margin-top:14px;width:100%;background:#303d55;color:#fff;cursor:pointer}\n.actions button.download-trigger{font-size:12px;padding:9px 10px;border-radius:9px;background:#f3c36a;color:#211707;font-weight:800;cursor:pointer}\n";document.head.appendChild(style);
+ const modal=document.createElement('div');modal.className='download-modal';modal.id='downloadModal';
+ modal.innerHTML='<section class="download-panel" role="dialog" aria-modal="true" aria-labelledby="downloadTitle"><h2 id="downloadTitle">Choose video quality</h2><p id="downloadMovieName"></p><div class="quality-list"><button class="quality-choice" data-quality="480p">480p</button><button class="quality-choice" data-quality="720p">720p</button><button class="quality-choice" data-quality="1080p">1080p</button></div><div class="download-status" id="downloadStatus" aria-live="polite">Select a quality to check availability.</div><p>Downloads are available only for videos Cinema World owns or is authorized to distribute. Ads are not enabled yet; add an approved rewarded-ad provider only if its policies permit this flow.</p><button class="download-close" type="button">Close</button></section>';
+ document.body.appendChild(modal);
+ let activeMovie=null,activeQuality=null;
+ const status=modal.querySelector('#downloadStatus');
+ function choose(q){
+  activeQuality=q;modal.querySelectorAll('.quality-choice').forEach(b=>b.classList.toggle('selected',b.dataset.quality===q));
+  const url=activeMovie&&activeMovie.downloads&&activeMovie.downloads[q];
+  status.textContent=url?'Authorized file configured. You can continue to the download.':'No authorized '+q+' file has been added for this title yet.';
+  let old=modal.querySelector('.download-now');if(old)old.remove();
+  if(url){try{const parsed=new URL(url);if(!['https:','http:'].includes(parsed.protocol))throw new Error();const a=document.createElement('a');a.className='actions download-now';a.href=parsed.href;a.textContent='Download '+q;a.target='_blank';a.rel='noopener noreferrer';a.style.cssText='display:block;text-align:center;margin-top:12px;padding:12px;background:#f3c36a;color:#211707;border-radius:10px;font-weight:800;text-decoration:none';modal.querySelector('.download-panel').insertBefore(a,modal.querySelector('.download-close'));}catch{status.textContent='The configured download link is invalid.';}}
+ }
+ document.getElementById('grid').addEventListener('click',e=>{
+  const btn=e.target.closest('[data-download-title]');if(!btn)return;
+  activeMovie=movies.find(m=>m.title===btn.dataset.downloadTitle);if(!activeMovie)return;
+  modal.querySelector('#downloadMovieName').textContent=activeMovie.title;
+  modal.querySelectorAll('.quality-choice').forEach(b=>b.classList.remove('selected'));
+  const old=modal.querySelector('.download-now');if(old)old.remove();
+  status.textContent='Select 480p, 720p or 1080p. Only authorized files can be downloaded.';
+  modal.classList.add('open');
+ });
+ modal.querySelectorAll('.quality-choice').forEach(b=>b.addEventListener('click',()=>choose(b.dataset.quality)));
+ modal.querySelector('.download-close').addEventListener('click',()=>modal.classList.remove('open'));
+ modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+ const originalRender=render;
+ render=function(){originalRender();document.querySelectorAll('#grid .card').forEach(card=>{
+  const title=card.querySelector('h3')?.textContent;if(!title)return;
+  if(card.querySelector('[data-download-title]'))return;
+  const b=document.createElement('button');b.type='button';b.className='download-trigger';b.dataset.downloadTitle=title;b.textContent='Download';card.querySelector('.actions')?.appendChild(b);
+ });};
+ render();
+})();
 
 </script></body></html>
