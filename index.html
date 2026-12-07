@@ -139,4 +139,20 @@ loadOttNews();
  render();
 })();
 
-</script></body></html>
+</script><script>
+/* Keep the Download control on cards after search and filter updates. */
+(function(){
+ const grid=document.getElementById('grid');if(!grid)return;
+ function addButtons(){
+  grid.querySelectorAll('.card').forEach(card=>{
+   const title=card.querySelector('h3')?.textContent;
+   const actions=card.querySelector('.actions');
+   if(!title||!actions||actions.querySelector('[data-download-title]'))return;
+   const b=document.createElement('button');b.type='button';b.className='download-trigger';b.dataset.downloadTitle=title;b.textContent='Download';actions.appendChild(b);
+  });
+ }
+ new MutationObserver(addButtons).observe(grid,{childList:true});
+ addButtons();
+})();
+</script>
+</body></html>
