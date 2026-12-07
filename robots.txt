@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nishadraut33-cmd.github.io/cinema-world/sitemap.xml
