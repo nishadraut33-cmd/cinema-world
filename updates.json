@@ -1,12 +1,30 @@
 {
-  "updated_at": "2026-12-11T08:02:57.358132+00:00",
+  "updated_at": "2026-12-11T13:55:28.226035+00:00",
   "source_note": "Headlines are collected automatically from Google News RSS search results. Verify film availability on the official streaming service.",
   "items": [
+    {
+      "title": "New OTT releases this weekend: 10 new movies and shows coming on Netflix, JioHotstar, Prime Video and more - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNa1FadXRIcGhvcjlnQlVzbS1VX2pIdzVxSzk0TEVPWEowYkRob3RPV2lHRlAzQUZhQmxiYTNaaGM5dlpNdDJaeHZhcUJUM0tGSDhGbGRBbk5YVHUtWXloaFFfd3NuRk42NF9GTURfU2pJVnFCSFNGa0tOMlRkMjBlb2pnQjUwOEVWSFptNi1ldzlrdW9KYzlZRzhvVmJYUUVtV1dSaEhQVDV0MTMyLWJ5NlVBSjNtdExXTnAxOEFxZjJCaGhrTzVocjFOenctUUpxVmZOcVU3WE9vVG5aSnhISVV5Q0I0YW8wZ3VTLXM2RWd5WmdpbmVBM3lDR0tIYWZoNmJfM2VOVUc5M0FKM19sS1NLMTB1NE80ZGUzWmtvTmIxX2tCVlpFYmlNU29pMHBGeXVSQTRuRS1VcDg?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-11T12:08:56+00:00"
+    },
     {
       "title": "New OTT Release Movies In Malayalam This Week - Filmibeat",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYk9FMTJwTjdPaE9FSF9iWkY3eHBBWVh5aW5sbUo3aExqRElQMGhwSzNJNXJJdjRjZzNBMEp6bUloMDE4RFJwdzhYc2Y4bUVPQ04wN0I1UWFMRkltdXFHd1VLeFJZVUZnSVZyMkRGUDhJYVNxaWUxY2hkanJVOEJNR0pCbkszb1R4NzZXLUNHLWtfMFItTzl5aHlqUQ?oc=5",
       "source": "Filmibeat",
-      "published": "2026-12-11T06:04:17+00:00"
+      "published": "2026-12-11T12:04:23+00:00"
+    },
+    {
+      "title": "New Kannada OTT Release Movies 2026: Latest Kannada Movies & Web Series Streaming Online - Filmibeat",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOT1F3TWdqdFI1MGU5YWVrY2lpSWxMcHRkVm0xc1lsNDdoWmc5NVdRUmRmSGtEOThRMWl5N0xla09EUV9UNTY0VVhyRjNpaFJEOWJrVHRnNThEeVRPOUUxd2NLQTRkeGJTZGxEbGVPQTVwZ3k3ajNucmdLTURFTkF1anotdE9TSU5yXzNVNnpVVEJYamVYY2hzYzEzaUd6SkZrR1hZdXZleXpjT01TUjhyZFlpOFZWWjVnMVZuZzJpQWIxeFB3dklTLXFzTHJjZHZ3bWpja2pB?oc=5",
+      "source": "Filmibeat",
+      "published": "2026-12-11T09:29:47+00:00"
+    },
+    {
+      "title": "Tamil, Malayalam, Telugu And Kannada OTT Releases: Bouma, Donga Naa Koduku, Itlu Arjuna; Movies, Web Series To Watch This Weekend - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQRVBITHh2NlFaVU9uZzhzR1lTYUV0WVpuSGhmT0hfN1lkM2ZJZi1ZSW9uUFJERlRGRlNSZnIzZ0hoVUdCdUo4SGg5ZlBpOTZDdm9oekxOWUotRVZwaXJWWkpfb0NDNng3aWtINXZnRDhEUk5UR0Z1YnF4RlE3cUpLUFdoRmhpX2g3ZFZ0eUZ0V3o1OVd5akVjTmpabF90MHV3bG8zcXEzM3NZaWxWWXp2VWhEZ2g3eFhBd1RYVHdJVTJRcjFPT282VEExbVdsWE1CRFk1M3NuQTBHOE5hV2p1SWZsaS01TE5LWWpzeGxpYjJ6Unh3Z1dYTldYTjVlQQ?oc=5",
+      "source": "NDTV Profit",
+      "published": "2026-12-11T08:55:41+00:00"
     },
     {
       "title": "Friday OTT releases (December 11, 2026): Cameron Diaz's 'Bad Day' to Justin Timberlake's docuseries 'Timb - The Times of India",
@@ -49,12 +67,6 @@
       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNcTNJOGtITDVfVmZ5N0sweFZEUnlCMzg3N21qMlNXU1duckpEdUZXRHExRURibjJjZzkwZlNfZ0ZkYm1ZVldZeVJkOVJKdlB4bk5pMmJtQldLU19EdmNLUHJHakVkcWdjU055ZnNJVTVpVUtnbVVrMTItQXFNYjBuQ2tKNWhveGNvZW1lbENjYzZBNExOcFJPR1dFWEJySXMyamxuZVZJTFlxR2pJMEZyYmpaMURQREdhNmJnWmVXQkJQTU5FbHlMS3pDV3hyWjBRbHJ3enZlOV9uTl9kekpmYXFuc1ZDZndITmJtWTgyeGgzcXFkZzJYS0JrUWNoMEM1c29haWI5VnU0cmNqZjF5ME5STGtobllQckw3cmwydEJfXzk0LWlMS1VSUzlsU290OC1yRGdSbjczT2lLQ05aVzFKeWRKVHN20gHOAkFVX3lxTE01dElMcDY1Q09GUGFZdWZJR1RhZ0stODVhRVdlOGJxc2VRTWVlcVgtMnBqV1l4b05nUmdNOFVIT3R0bFh0cURkSFNKRXRuSGZ4WGw3YkcwN0NDN191eXA0d2QwSUd0S1RjUDZ4eTlQUEpvUGtiWUJrTGVEbVROS0ExUjVBX252NFdXcVJUbVUxTVJFTzBOSTBSa0l6cnMtLWtVeHc0d293TnlvNUhfQWxEa19meDZpZVpLVEx3eGgxX2FScEl6ZWtHT0diRVRxemJST2J2T2ZiVmo2UllGR3lNQ2FmWG5ScjlmUkJKMWF5aFpWMk5MR2w3b0k3eGdwVVJ3bjRnVTJTQkczY2xRUW9Sa0ZkNFZ1QU5hbmpJNXdCb3RGWFJUOHBHdHlsbnBDdlRzQTF0Vm1TMldoQnhwRmRrc0lnb3BRclRnNnVvaGc?oc=5",
       "source": "The Economic Times",
       "published": "2026-12-09T14:54:46+00:00"
-    },
-    {
-      "title": "Harry Potter And The Philosopher's Stone Series Trailer, Release Date Out: When And Where To Watch In India - News18",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQblFUUzQ3VUdyZjI4bGUzdzBwRGZVWFMySlRsQjV6NTRKdlZKVHZCdzBVbVNOUDdpSkp2WW5kWlFobnlHbU1sNS1vZmo0S21tTUVlWkt4ZWJMMjRuTEN2aHVsUWZBZWE2b3o1UHNjQmJWZm1zaDdnMFhCLWFVN0hTZ1Zmbi1RSEk0ZS1neUg4bnlicEV1S0s5YWptcDBCTVIzWXZRQl9BN2tpT0h2UHVfcS1Zdm5iQ1ZzaDlSZzFwTWY3RzBGM0dwVHZHc0J1eGpSR1lQZ2tUall6VnhyRzZib0NiTnJiTDIzSDRVbmlNQmFBZnhZTmxKcVlSWWtmZnJlWnfSAYcCQVVfeXFMTWoyZXdhOU1IX1JFbFBXSUZBZkRlWUNrUmxWUXNPMkpYUmZOVTJSTmhfZTlsLTR5cXREV2Y0cTE4UzZqdGRDYU9PUW1FNGo5YVd6MHZ0RGxrNl82UnRhRzlGdFVCN090QnRQVkpnd19ta1VYQlU2X3lVNFVNMHBfUGRYZ0FBZjRGU2hjN09DdXJIYWtoRFF5MTdTOHVBWVplSDRiMU5QZ3hEY1hFVkg4WE9KdDBJRnFTSmN1WC13Z3VtaC1wS0lDU2JCeDQ0VWprRkRzU0YtY0RTZmZfNkkxbUk0RTUzN280NkFMdVFNQldrUnd2eF91bWhMSG9JQ0ltSUhWNTZmbjg?oc=5",
-      "source": "News18",
-      "published": "2026-12-09T08:55:50+00:00"
     },
     {
       "title": "Friday OTT releases (December 11, 2026): 7 new movies & shows on Netflix, JioHotstar & more - GQ India",
@@ -105,6 +117,12 @@
       "published": "2026-12-04T07:30:00+00:00"
     },
     {
+      "title": "New OTT releases this weekend: 6 new movies and shows coming on Netflix, JioHotstar, Prime Video and more - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNjBQV0xVUjNQREZ5UTFad01CaG5zZ09qaVNmZ2pjZGQ3RnBETldqQWRlRmRnbWNzblRpTUdDeU1HeEJrYXNNRkxPcjJ6b0dueHBGdTZweG1Jd0l2RmhGaWs2eXg4RW1PYzVkNnZ2WkRlTnhSTXBrYlhUUXRadGpEYURsM0FvWUhVZWxseXg5SnpFUWMyYUdLRHFYZWFoT3o1cmlwQUpPZ2Q3UUNPeWlBMlh1SVF5cDRQUHpEdXcyVDZ5cWtCcktUa2hnRC04TnRidzdPREE2SnVVcFFYODF6dS1Rd19rR3hUSG5pZ3lPTTRON01TdTlzbmZkLV9pWFRtc0ppRTN1VUVnMjI3WHRtcXpOajFSdlk?oc=5",
+      "source": "The Economic Times",
+      "published": "2026-12-04T07:05:35+00:00"
+    },
+    {
       "title": "OTT releases this week (November 30– December 06): 'Panchayat Season 5', 'Mission: Impossible', 'Pride and Prejudice', other releases to watch this weekend - Business Today",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNTnp1YktDQ2lFMnJTWjlXVHp4UDlJb2pqd1lkNmpYSmxWVkZsMzIwU1ZfQU9JXzJwQXMtVTh3ZGt1TllrTi10XzF3ZlZxRnBaazRwYTNXcU9JVXZNQjJ0SVpsVXFBcmYtM2U2NXR1d1pvbUVMVmI5bUNfMGw3VEo0QWlkWHM4Zl9wZ2FTY2RBUlBBTGdRdlhEX1F5MGFYZzcwYk1IbzV6ZWNENVlqazE0LVVHaWR3TUlqUVliVFJ6VTlzd2pWUDBuUUU4dnpoVF9tdEpuX1ItLUNZLXR6MHlSYkNJTGVXbTRCaDIwVjBxWkJNekoyTFpuSFlJN18tMGJGWHo2ekpWQW9xZXJkN0NWZUppeVQwT2V0X056UWs3c2dJVGxoS2hhcWdueW5FVUZ3OXNXZ05nRzNnb0NmNXfSAcMCQVVfeXFMUGJPWEVyNlh5NVRBYlR6QV84eE9UTTgzUjQ1dU83b3FFNkh5QWV6aE5UTU5BalF4RExoR1doRzBybC12NWt5TUFJSjBTbldSQVY5aktDS0ktMkRtV3JONDNYaHlwMG42RWt0SkZzWTQtOWliNWNpdU1ROGY2M0FjbUZpNlYtaWVhQWR0OFA5eE9UMjAyWUFMQzBFU21rcS1PUkpzMG5OeGdrWG5INmxuSTN3TUtudW5GWGphOE9rRDJzMDRvNzhaZ3lkRjdFS0tVRTdKRzQ0Y3Rqa1MzSGQxVUV1Q21wUGgxOE5nQWtRQWRhWGpOWXROUVRZQXJZQnJQZ2hqVWFMOXltZVFkMkhpQS0taU43UU1CSElZWEZjZm9LVjhQMnZBQTdSNUI1ZTFoRHJwNnVmX3RONHh4QXBtMTFuZWs?oc=5",
       "source": "Business Today",
@@ -117,16 +135,22 @@
       "published": "2026-12-02T13:30:51+00:00"
     },
     {
+      "title": "Weekend OTT Watchlist: 7 New Movies and Web Series to Watch on Netflix, Prime Video and More - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOajF4VFFOTFJkMXQtOWo5MVVBUGVKUDRxLUxkdFBQc0YzVTcxMkI1djJDdnNNQUp3ZEVORkxrQmI2UDBGMmtoS3ZRSXllV2xEc2djME5JOUFGRlMwa1hrVjRhUjhoZmR0RTFXdlNsTGRxdHljOV9ocUhPYkRvRlBkbHhMZWNBTGtuaTFFU3F5NUxDMTlySk1kZm5GZlNWVkJDTkhBRm04M0tBZlpUUkJfV0otalp0QmYxZGlVaDkzXzc0SWo4MGtqbU0zQ1AybU9fMG5JMXA3RGhRRUtHVW0yVTJUcW9TUldZSllB0gHwAUFVX3lxTE1CdUxjWEgzSGJXeHFaeGVwTVVHWGZOZHFfWUpBLVdOVHNmU1NOUWNGTG81bHR5REoyaVBmeXB2VF8tRDctUkFCMnVGVDlXaXRzbERMRXVPZkhORGZTXzNDNjIyS3lmWTJsTGpDNjhVbGt4Q3NrdW1rdzJ6RHJuRXZWQ054VE5Fcjc5NTY5OG1kaWU5VGFQandGdmZDaFV0S1J0bXpzNGpmZkc3WjRDUEVrQnBWUHFWbmE1MXl3aU5WanlobEo1ZHB4UXh2NVJJeFVORWtIR1FtU29GUGhCT2otelRWVWVZVUVGa1RCMWhrdA?oc=5",
+      "source": "Moneycontrol.com",
+      "published": "2026-12-02T08:00:00+00:00"
+    },
+    {
       "title": "Friday OTT releases (December 4, 2026): 5 new movies & shows on Netflix, JioHotstar, ZEE5 & more - GQ India",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTFk5LU0tUmZIMXo4Y2dESThUSS1RRF9IYlFheFN4REFRZXVwSVBvRDVReUlETkFxbUVSMU1pUjVWNjZEU3ZpdjNmTEFHNWlsaGpjWnBBOXVnd01zT1NUb1V0b0RNRkNYTnRiZWtDR0pRc19tQ2VDTjk2bEVwcE5iWWxSbThKQmQwaWdsQnJTZEwtcHFodU5iNjZ5aVpRR2plNFE0TGItUUlYWEdyTGx6MEpBVmdjZmtnLWs4S2ZlQ3M3eFpU?oc=5",
       "source": "GQ India",
       "published": "2026-12-02T08:00:00+00:00"
     },
     {
-      "title": "Weekend OTT Watchlist: 7 New Movies and Web Series to Watch on Netflix, Prime Video and More - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOajF4VFFOTFJkMXQtOWo5MVVBUGVKUDRxLUxkdFBQc0YzVTcxMkI1djJDdnNNQUp3ZEVORkxrQmI2UDBGMmtoS3ZRSXllV2xEc2djME5JOUFGRlMwa1hrVjRhUjhoZmR0RTFXdlNsTGRxdHljOV9ocUhPYkRvRlBkbHhMZWNBTGtuaTFFU3F5NUxDMTlySk1kZm5GZlNWVkJDTkhBRm04M0tBZlpUUkJfV0otalp0QmYxZGlVaDkzXzc0SWo4MGtqbU0zQ1AybU9fMG5JMXA3RGhRRUtHVW0yVTJUcW9TUldZSllB0gHwAUFVX3lxTE1CdUxjWEgzSGJXeHFaeGVwTVVHWGZOZHFfWUpBLVdOVHNmU1NOUWNGTG81bHR5REoyaVBmeXB2VF8tRDctUkFCMnVGVDlXaXRzbERMRXVPZkhORGZTXzNDNjIyS3lmWTJsTGpDNjhVbGt4Q3NrdW1rdzJ6RHJuRXZWQ054VE5Fcjc5NTY5OG1kaWU5VGFQandGdmZDaFV0S1J0bXpzNGpmZkc3WjRDUEVrQnBWUHFWbmE1MXl3aU5WanlobEo1ZHB4UXh2NVJJeFVORWtIR1FtU29GUGhCT2otelRWVWVZVUVGa1RCMWhrdA?oc=5",
-      "source": "Moneycontrol.com",
-      "published": "2026-12-02T06:42:29+00:00"
+      "title": "December 2026 OTT releases: Call Me Bae 2, Emily in Paris 6, Harry Potter, Panchayat 5 and more - News9live",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcDBKNTJIUzVPVXZTMnpqSzkyajFoalY4cVZ5RVZoWlI1QzAzdlA0b04xRGdJMTFsSTFzRmxuSmQ0eGNTLUJFUVpqelZmNFpPNmxzLTA4VjVKaFJmYlNNcWJ2eU1RT1ZTYWxMWFRjQkYzUFRjRnctV2dWeTJsYkloNVl0ZTV6azVzR1pPSGhpOFNzNWh6eVhxdW9Hb1VfelloZFlOTkhOUDBWeEV3cFdORm4yZUPSAboBQVVfeXFMTWZDbXZOeDhweXlVdWRwUmYyZlJIMXpBakdMOHNoNzZselFVR0pFajAzZVFtZ0F3c1hIbWowUjlNSm5yNUx6MHlkODhHcldkTmNYQUQ3OUIxenJWSWlKOUluWlBGRWRxbVpxd0xNUWpoLXlFWHJsUXpqOF9kcnZmNkxUVVpiZ19xUVJyTXBlVVdEck5wOG1QbTB4ekZ4SlJEdFpIRFY3TnhjNFQzZk1jVXFjc3BwMm9oN1dB?oc=5",
+      "source": "News9live",
+      "published": "2026-11-30T12:27:25+00:00"
     },
     {
       "title": "Tamil, Malayalam, Kannada And Telugu OTT Releases: Melbourne Mates, Scene; Movies, Web Series To Watch This Week - NDTV Profit",
@@ -157,30 +181,6 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYWVWbmxxUzd1NFRlRGJBYmctX1R3RVZscl9pQVUxUW16TDVtYkg5UGtvckhJM0tKUG9vYXpnVWZ2MEJRX1RJVktBWkNKN3ZHem5uYXJ2amxCVl9nM25NdUlfd3FvMFVsemM4UDhvQ0gwOUlsOW5YU3dZVWZNRWg5RFdFZU8wbk4zRWs5WFZJTTBzQlNnYXJOUDR0U3JRdnMwUVFNNWFXMF8tRWhVTHNEMW1vdFM0ZTNZVnF1U05wNjJ0NXhYOXZQeUJFQXBHSG45VlVteTdNakhHWG04N2NEOdIB5gFBVV95cUxQUEFNNkFxT2JiZlk4SXBCX0tya1gwVWtVUlBmX3BLZEVvRDlXRHVRbFVuSm9RQmtnaE1fZVEtNUJFZExKcHIzdEcza0xhNF8yX01nYVhhTDBCWHlqZFE4d3lWTXMtTWxhSlQxN1NxdExmYnpwc3ROaVVYb24xN0pLeFJCTEw2VjYyX25GYW9HQWdzWXV6NklBTVRUc095OTY5dGZOXzBtU0YzUlpMbjJMcGFDUUlBcUxnaWl6WXNSOUkzZnpQLVdFbVpYVV9oTmV3QlI5VU9JNEFPLW52VFRRQkhtUE5hdw?oc=5",
       "source": "News18",
       "published": "2026-11-29T08:00:00+00:00"
-    },
-    {
-      "title": "OTT releases this week: November 27 to December 3 - IndulgExpress",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUTd0MmRGM2t5eF9KaTBwYWFXSzRfSkp3N1lDM1UxSjU3dUkzN1htMllrUVBMX1ZfVXlUa2RuZGQ4WnBQYUZyYlRlX2hic0dMd296N0hka3E5NmloaGZWakZ4OG9KWVhfamJKWVZIeFp2UlYxZVRndEFvN2tldkxPYmRDc21tYWNaemVwZnBnb2hLWTA0NDl1VnI1S01rclZub0dRYmRzaW01dUo10gG6AUFVX3lxTE5WZHdILVBDTnZZZEl6MHBjRFVTSmplWW5yYzFDbXZDZm01UVZnbzZja191SUdrdFFGd3YxLXE1aFJLZGNRN2lkR1p6cEtDLUVscEZLRXJUYjBsNmwxR2xVMTZYTXo4cEtkNHpaQ25VNEFMLXlhNGF5cUZIa3Yyb2txRlM4dFAwcEZPR2w2cHR4THJrRUdRaTJfSDkwaFJpZlVSYld1LWVOeHQxcm1jX1lxYVhsWnE3cjFsdw?oc=5",
-      "source": "IndulgExpress",
-      "published": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "title": "New OTT releases to watch this weekend: 10 new movies & shows on Netflix, Amazon Prime Video, ZEE5 & more - GQ India",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRnRIeS1DdzVvdW1QaE9PcDVYNjZ1cE16dmJZbV8tRTBjMEdGa0RVeHRKaHFrazhQNjVMN0JJWXhXYzNpWHVIWEE2NlBFcmpDUGJENF9YQ2lUUEEtYzMyZ3dfRWF4Rm84Z29kb1lKNzhYTVc1V3BXWHVRYVA1QWxvNlRDTFNyTjNqSldSRS1tbFRfZEFQQWJwMkxxcHFiMWVHTFhjRkRGaWxxTnZDelJDNGJuR0xxckZ6VDRtdi02X0JnTVZC?oc=5",
-      "source": "GQ India",
-      "published": "2026-11-28T08:00:00+00:00"
-    },
-    {
-      "title": "What To Watch Tonight On Netflix, Prime Video And More: Drishyam, Dhai Chaal, Octopus On The List - Esquire India",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeVpUOFh2V19ZdUplRzRXTkd5dmUzMHJxUGJ6NG9Pdlk1NmdocjBFRFBsZ09wZFhlX2hfT285Y1lmT0tVaGJCSS1nZGdPRWlXZXdEd0RXUEk0eWpjcE9xcjBuQkNsTURNajQ0aTlqVjJtUzB2eGVxVEtlcTF0S1JSb295VUkzV2lsbnRqYUVxUF8wTFhDdjdDQi1uUzZEcTZqMDdRdm5SeVVBZGVSSlI0QVExako0UUZxVlZ2SHdnVmRQMzQ1cURHTDdwZ3pWcnZzUEtvMHJsRm9lLXljc1VPSi03VGMxRm410gH2AUFVX3lxTE94Qk5ielE2TGV1cl9BQnZ5bjBhWWNNZVRxc2FzaE43djlFZVNLSFo5VlplbnBZUnFwbnh5QzdGbjVyTnBsZC1GRU5pMThmM0ZBMm5ra1pwYk9MSkFfYTFlMEhyQVBWZm1xU05aWFk1RlBreXhSRzZGT2VKb1FSM0EyWmo3ZGJVZmVTRkdyUDUxQ1J4VHo5bkd0YVZJNkdhSVotQ3RKNG54UmwxeDlXTGJlQ1gyX0tUVzk2YkIzSjUxQTZidWg1ZzhkMUxnODduTTBqS1ZWWW1OQTF4b0tRdjhZTnRWRmhKRFhEZEJFTGhFMV9iQ2pnZw?oc=5",
-      "source": "Esquire India",
-      "published": "2026-11-28T01:48:54+00:00"
-    },
-    {
-      "title": "Tamil, Malayalam, Telugu And Kannada OTT Releases: Octopus, Aadarsha Kutumbam House No. 47; Movies, Series To Watch On Weekend - NDTV Profit",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTjVzNlFTYktIUHBrX2pORW82T052anVPcXBtMDNDR2Y0WFVfTUJUYmtQQXo4azdFcjFZZmQySTlzYTlILV9hMmFDSGlqdXBiMUFhaTR5QldsTEpZZEpvLWtkcFBFNXRnVzVtOXhoVWozbkVTblV1TTd6cmhSNGVrVS1XVmdSNVlkM2g3WEg3TWhaZzlQdERjV08zcDYwRjRLQ1ZrcTczeVpZbHk4aFp2OWVNY1hEU1ZUZHduMExtZkhPTkFGT0hpNzhBV2xYUnFrZHdZbUxrWEFKX09VQ1B5NDhCUGxLbERIcE0xUDgwVS1qclhDYk9qQ1NWRXUwUQ?oc=5",
-      "source": "NDTV Profit",
-      "published": "2026-11-27T08:00:00+00:00"
     }
   ]
 }
